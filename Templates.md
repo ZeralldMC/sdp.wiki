@@ -18,4 +18,4 @@ Then, you should create the first template:
 
 Here we created a template **"my_template"** and set parameters that when it is used it will show margin with a value of 0 and color with a value of white.
 
-We can write almost anything in there and create as many templates as we want. If you're wondering what other "variables" there are, visit the wiki's "immutable classes" section
+We can write almost anything in there and create as many templates as we want
