@@ -1,4 +1,9 @@
-# SDP Scripts
+<br>
+<div align="center">
+<img width="100" src="https://dev.yurba.me/cl/sdp/assets/sdpscript.svg">
+<h1>SDP Scripts</h1>
+</div>
+<br>
 
 We made scripting in SDP so that it would be possible to dynamically change the elements on the page or use scripts as something else, honestly we have not figured it out. 
 
